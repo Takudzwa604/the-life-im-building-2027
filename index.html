@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090d17">
+<title>The Life I'm Building — 2027 Vision Experience</title>
+<style>
+:root{--bg:#090d17;--panel:#111827;--panel2:#151e2d;--gold:#d8b878;--gold2:#f1d9a2;--ink:#f4f0e8;--muted:#a8afbd;--line:rgba(216,184,120,.22);--green:#9bc5a6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.55}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 15% 10%,rgba(43,63,91,.35),transparent 40%),radial-gradient(ellipse at 85% 30%,rgba(119,83,43,.14),transparent 35%),linear-gradient(145deg,#090d17,#0d1420 55%,#090d17)}
+a{color:inherit}.wrap{max-width:1180px;margin:auto;padding:0 26px}.nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid rgba(255,255,255,.08)}.brand{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:700}.nav a{font-size:12px;text-decoration:none;color:var(--muted);margin-left:22px}.nav a:hover{color:var(--gold2)}
+.hero{min-height:650px;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:76px 0 70px}.eyebrow{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:700}.hero h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(54px,8vw,104px);line-height:.94;letter-spacing:-.055em;font-weight:400;margin:22px 0}.hero h1 em{color:var(--gold2);font-style:italic}.hero p{max-width:520px;color:#c1c6d0;font-size:16px}.hero-quote{margin-top:32px;border-left:2px solid var(--gold);padding:4px 0 4px 18px;color:#e7dfd0;font-family:Georgia,serif;font-size:18px;font-style:italic}.hero-art{height:500px;position:relative;overflow:hidden;border:1px solid var(--line);border-radius:4px;background:linear-gradient(0deg,rgba(7,12,20,.86),rgba(7,12,20,.04) 65%),url("vision_board_assets/hero-sunrise.jpg") center/cover no-repeat;box-shadow:0 35px 90px rgba(0,0,0,.35)}
+.sun{display:none;position:absolute;width:260px;height:260px;border-radius:50%;right:12%;top:10%;background:radial-gradient(circle at 35% 35%,#f4dca7,#bd9860 50%,rgba(150,107,55,.1) 72%);filter:blur(.2px);box-shadow:0 0 80px rgba(218,177,105,.18)}
+.horizon{display:none;position:absolute;left:-5%;right:-5%;bottom:0;height:58%;background:linear-gradient(165deg,transparent 0 18%,#172537 18.2% 19%,transparent 19.2%),linear-gradient(180deg,#172537,#0a111c 70%);clip-path:polygon(0 35%,18% 16%,37% 29%,57% 4%,78% 25%,100% 0,100% 100%,0 100%)}
+.path{display:none;position:absolute;bottom:-10%;left:34%;width:34%;height:55%;background:linear-gradient(90deg,transparent,rgba(220,185,122,.13),transparent);clip-path:polygon(40% 0,60% 0,100% 100%,0 100%)}
+.art-label{position:absolute;left:30px;bottom:28px;z-index:2}.art-label small{letter-spacing:.25em;color:var(--gold);font-size:10px}.art-label strong{display:block;font-family:Georgia,serif;font-size:32px;font-weight:400;margin-top:5px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{border:1px solid var(--gold);background:var(--gold);color:#111722;padding:12px 18px;text-transform:uppercase;letter-spacing:.12em;font-size:10px;font-weight:800;cursor:pointer;border-radius:2px}.btn.secondary{background:transparent;color:var(--gold2)}.btn:hover{filter:brightness(1.1)}
+.section{padding:66px 0;border-top:1px solid rgba(255,255,255,.07)}.section-head{display:flex;justify-content:space-between;gap:20px;align-items:end;margin-bottom:28px}.section h2{font-family:Georgia,serif;font-size:clamp(34px,5vw,52px);font-weight:400;line-height:1.05;margin:10px 0}.section-intro{max-width:540px;color:var(--muted);font-size:14px}.micro{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.goal{min-height:270px;position:relative;padding:24px;background:linear-gradient(90deg,rgba(8,13,22,.97) 0%,rgba(8,13,22,.86) 53%,rgba(8,13,22,.25) 100%),var(--goal-image) center/cover no-repeat;border:1px solid rgba(255,255,255,.12);overflow:hidden;cursor:grab;transition:transform .25s,border-color .25s,background .25s}.goal:hover{transform:translateY(-4px);border-color:var(--line)}.goal:active{cursor:grabbing}.goal:before{content:attr(data-number);position:absolute;right:14px;top:-18px;font-family:Georgia,serif;font-size:112px;color:rgba(255,255,255,.035);line-height:1}.goal .icon{font-size:23px;color:var(--gold2)}.goal h3{font-family:Georgia,serif;font-size:27px;font-weight:400;margin:16px 0 8px}.goal p{font-size:13px;color:#b9c0cb;max-width:300px;margin:0 0 18px}.goal .affirm{font-family:Georgia,serif;color:var(--gold2);font-style:italic;font-size:14px}.goal-foot{position:absolute;bottom:18px;left:24px;right:24px;display:flex;justify-content:space-between;align-items:center}.goal-foot label{font-size:10px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}.goal input{accent-color:var(--gold);width:16px;height:16px}
+.progress-panel{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center;background:linear-gradient(110deg,#172235,#101724);border:1px solid var(--line);padding:28px;margin-top:22px}.progress-copy h3{font-family:Georgia,serif;font-size:26px;font-weight:400;margin:0 0 6px}.progress-copy p{font-size:13px;color:var(--muted);margin:0}.bar-wrap{height:7px;background:#283346;border-radius:10px;overflow:hidden;margin:14px 0 8px}.bar{height:100%;width:0;background:linear-gradient(90deg,#a27b43,#f1d9a2);transition:width .3s}.progress-meta{display:flex;justify-content:space-between;font-size:11px;color:var(--muted)}
+.ritual{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.ritual-card{border-top:1px solid var(--gold);padding:18px 4px}.ritual-card strong{font-family:Georgia,serif;font-size:20px;font-weight:400}.ritual-card p{color:var(--muted);font-size:13px}
+.manifesto{padding:64px 34px;text-align:center;background:linear-gradient(135deg,rgba(24,36,54,.95),rgba(14,21,33,.95));border:1px solid var(--line);position:relative}.manifesto:before,.manifesto:after{content:"✦";position:absolute;color:var(--gold);font-size:16px}.manifesto:before{top:22px;left:26px}.manifesto:after{bottom:22px;right:26px}.manifesto blockquote{max-width:850px;margin:18px auto 24px;font-family:Georgia,serif;font-size:clamp(25px,4vw,42px);line-height:1.25}.manifesto cite{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-style:normal}
+.reflection{display:grid;grid-template-columns:1fr 1fr;gap:18px}.field label{display:block;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}.field textarea{width:100%;min-height:110px;background:#101827;border:1px solid rgba(255,255,255,.12);padding:14px;color:var(--ink);font:14px/1.5 inherit;resize:vertical;border-radius:2px}.field textarea:focus{outline:1px solid var(--gold)}
+.footer{padding:38px 0 50px;color:#8791a1;font-size:11px;display:flex;justify-content:space-between;gap:20px;border-top:1px solid rgba(255,255,255,.07)}.footer strong{color:var(--gold);letter-spacing:.15em;text-transform:uppercase}
+.toast{position:fixed;bottom:20px;right:20px;background:#e9d3a6;color:#111722;padding:12px 16px;font-size:12px;box-shadow:0 10px 30px #0008;opacity:0;transform:translateY(10px);transition:.25s;pointer-events:none}.toast.show{opacity:1;transform:translateY(0)}
+[contenteditable=true]{outline:none;border-bottom:1px dashed transparent}[contenteditable=true]:focus{border-color:var(--gold)}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:50px 0}.hero-art{height:360px}.grid{grid-template-columns:1fr 1fr}.section-head{display:block}.progress-panel{grid-template-columns:1fr}.ritual{grid-template-columns:1fr}.reflection{grid-template-columns:1fr}.nav nav{display:none}}
+@media(max-width:520px){.wrap{padding:0 18px}.grid{grid-template-columns:1fr}.hero h1{font-size:58px}.goal{min-height:245px}.manifesto{padding:48px 20px}.footer{display:block}.footer span{display:block;margin-top:10px}}
+@media print{body{background:#090d17}.nav,.hero-actions,.goal-foot,.reflection,.btn{display:none!important}.hero{min-height:auto;padding:30px 0}.hero-art{height:320px}.section{break-inside:avoid}.goal{min-height:220px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="nav">
+  <div class="brand">A personal vision experience · 2027</div>
+  <nav><a href="#vision">The vision</a><a href="#rituals">Daily practice</a><a href="#reflection">Reflection</a></nav>
+</header>
+<main>
+<section class="hero">
+  <div>
+    <div class="eyebrow">A new chapter · A deliberate life</div>
+    <h1 contenteditable="true" aria-label="Editable vision board title">The life<br>I'm <em>building.</em></h1>
+    <p>Not a promise that everything will be easy. A reminder that every day is an opportunity to build with purpose, show up for the people I love, and move closer to the future I believe in.</p>
+    <div class="hero-quote">“Commit to the LORD whatever you do, and he will establish your plans.”<br><span style="font:10px/2 system-ui;letter-spacing:.18em;color:#d8b878">PROVERBS 16:3</span></div>
+    <div class="hero-actions"><button class="btn" onclick="document.querySelector('#vision').scrollIntoView({behavior:'smooth'})">Explore my vision</button><button class="btn secondary" onclick="window.print()">Print / save as PDF</button></div>
+  </div>
+  <div class="hero-art" role="img" aria-label="Cinematic sunrise over a mountain horizon, symbolizing a new chapter">
+    <div class="sun"></div><div class="horizon"></div><div class="path"></div>
+    <div class="art-label"><small>2027 · THE YEAR OF INTENTION</small><strong>Keep becoming.</strong></div>
+  </div>
+</section>
+<section class="section" id="vision">
+  <div class="section-head"><div><div class="micro">Six chapters · One direction</div><h2>What I'm building toward</h2></div><p class="section-intro">These are not just outcomes to wish for. They are areas where I can take meaningful action. Tick a chapter when you've made progress, and move the cards to arrange your priorities.</p></div>
+  <div class="grid" id="goalGrid">
+    <article class="goal" draggable="true" data-number="01" style="--goal-image:url(vision_board_assets/career.jpg)"><div class="icon">✧</div><h3>Career breakthrough</h3><p>Turn my applied data science training into meaningful work. Build, solve real problems, and grow into a trusted data professional.</p><div class="affirm">“My skills create value.”</div><div class="goal-foot"><label>Make progress</label><input type="checkbox" aria-label="Career breakthrough progress"></div></article>
+    <article class="goal" draggable="true" data-number="02" style="--goal-image:url(vision_board_assets/family.jpg)"><div class="icon">♡</div><h3>Family & love</h3><p>Be present. Build a home filled with patience, laughter, health, support and memories that matter.</p><div class="affirm">“Love is something I practice.”</div><div class="goal-foot"><label>Make progress</label><input type="checkbox" aria-label="Family and love progress"></div></article>
+    <article class="goal" draggable="true" data-number="03" style="--goal-image:url(vision_board_assets/faith.jpg)"><div class="icon">✦</div><h3>Faith & purpose</h3><p>Keep God at the centre. Choose gratitude, prayer and trust, especially when the next step is not yet clear.</p><div class="affirm">“I move forward in faith.”</div><div class="goal-foot"><label>Make progress</label><input type="checkbox" aria-label="Faith and purpose progress"></div></article>
+    <article class="goal" draggable="true" data-number="04" style="--goal-image:url(vision_board_assets/finance.jpg)"><div class="icon">◈</div><h3>Financial growth</h3><p>Make thoughtful money decisions, reduce financial pressure, strengthen savings and create room for opportunity.</p><div class="affirm">“Small disciplined steps compound.”</div><div class="goal-foot"><label>Make progress</label><input type="checkbox" aria-label="Financial growth progress"></div></article>
+    <article class="goal" draggable="true" data-number="05" style="--goal-image:url(vision_board_assets/stability.jpg)"><div class="icon">⌂</div><h3>Stability & home</h3><p>Build a secure foundation, make wise long-term decisions and create a place where the people I love can thrive.</p><div class="affirm">“I am building a steady foundation.”</div><div class="goal-foot"><label>Make progress</label><input type="checkbox" aria-label="Stability and home progress"></div></article>
+    <article class="goal" draggable="true" data-number="06" style="--goal-image:url(vision_board_assets/growth.jpg)"><div class="icon">⟡</div><h3>Growth & mastery</h3><p>Keep learning in AI, Python, SQL, machine learning and leadership. Turn curiosity into capability and ideas into action.</p><div class="affirm">“I stay teachable and keep growing.”</div><div class="goal-foot"><label>Make progress</label><input type="checkbox" aria-label="Growth and mastery progress"></div></article>
+  </div>
+  <div class="progress-panel">
+    <div class="progress-copy"><div class="micro">Progress, not perfection</div><h3 id="progressTitle">A year built one step at a time.</h3><p id="progressText">Check off a chapter when you've taken a meaningful step in that area.</p></div>
+    <div><div class="progress-meta"><span>Chapters with progress</span><strong id="progressCount">0 of 6</strong></div><div class="bar-wrap"><div class="bar" id="progressBar"></div></div><div class="progress-meta"><span>Keep showing up.</span><span id="progressPct">0%</span></div></div>
+  </div>
+</section>
+<section class="section" id="rituals">
+  <div class="section-head"><div><div class="micro">Make the vision practical</div><h2>Small things, consistently.</h2></div><p class="section-intro">A vision becomes more than a picture when it changes what I do today. These simple rituals keep the bigger picture connected to everyday life.</p></div>
+  <div class="ritual">
+    <div class="ritual-card"><strong>01 / Begin with intention</strong><p>Take a quiet moment to pray, reflect and choose the most important thing to move forward today.</p></div>
+    <div class="ritual-card"><strong>02 / Build something</strong><p>Give focused time to a skill, a project, a meaningful application or a practical step toward a goal.</p></div>
+    <div class="ritual-card"><strong>03 / Be present</strong><p>Protect time for family, relationships, rest and the people who make the journey meaningful.</p></div>
+  </div>
+</section>
+<section class="section">
+  <div class="manifesto">
+    <div class="micro">My 2027 reminder</div>
+    <blockquote contenteditable="true">I can be ambitious without losing gratitude. I can face uncertainty without surrendering hope. I will build patiently, love intentionally, keep learning, and trust God with what I cannot control.</blockquote>
+    <cite>Faith · Focus · Family · Forward</cite>
+  </div>
+</section>
+<section class="section" id="reflection">
+  <div class="section-head"><div><div class="micro">A private space to think</div><h2>Notes to my future self.</h2></div><p class="section-intro">Write a few intentions or reminders. Your notes stay in this browser on this device; they are not uploaded anywhere.</p></div>
+  <div class="reflection">
+    <div class="field"><label for="priority">The one thing I want to make real first</label><textarea id="priority" placeholder="In 2027, the first meaningful step I will take is..."></textarea></div>
+    <div class="field"><label for="letter">A note to December 2027 me</label><textarea id="letter" placeholder="I hope you remember..."></textarea></div>
+  </div>
+  <div class="hero-actions"><button class="btn" id="saveNotes">Save my reflections</button><button class="btn secondary" id="resetNotes">Clear reflections</button></div>
+</section>
+</main>
+<footer class="footer"><strong>The life I'm building · 2027</strong><span>Designed as a reminder to live with intention. Progress is personal; keep becoming.</span></footer>
+</div>
+<div class="toast" id="toast">Saved on this device.</div>
+<script>
+const checks=[...document.querySelectorAll('.goal input[type="checkbox"]')],bar=document.getElementById('progressBar');
+function updateProgress(){const n=checks.filter(c=>c.checked).length,p=Math.round(n/checks.length*100);document.getElementById('progressCount').textContent=`${n} of ${checks.length}`;document.getElementById('progressPct').textContent=p+'%';bar.style.width=p+'%';document.getElementById('progressTitle').textContent=n===6?'Look how far intention can take you.':n===0?'A year built one step at a time.':`${n} chapter${n===1?'':'s'} moving forward.`;document.getElementById('progressText').textContent=n===6?'Every chapter has seen progress. Keep nurturing what matters.':'Every meaningful step counts. There is no need to rush the journey.';localStorage.setItem('visionChecks',JSON.stringify(checks.map(c=>c.checked)));}
+try{const saved=JSON.parse(localStorage.getItem('visionChecks')||'[]');checks.forEach((c,i)=>c.checked=!!saved[i]);}catch(e){}checks.forEach(c=>c.addEventListener('change',updateProgress));updateProgress();
+const toast=document.getElementById('toast');function showToast(msg){toast.textContent=msg;toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),2200)}
+document.getElementById('saveNotes').addEventListener('click',()=>{localStorage.setItem('visionPriority',document.getElementById('priority').value);localStorage.setItem('visionLetter',document.getElementById('letter').value);showToast('Your reflections are saved on this device.');});
+document.getElementById('resetNotes').addEventListener('click',()=>{document.getElementById('priority').value='';document.getElementById('letter').value='';localStorage.removeItem('visionPriority');localStorage.removeItem('visionLetter');showToast('Reflections cleared.');});
+document.getElementById('priority').value=localStorage.getItem('visionPriority')||'';document.getElementById('letter').value=localStorage.getItem('visionLetter')||'';
+let dragged=null;document.querySelectorAll('.goal').forEach(card=>{card.addEventListener('dragstart',()=>{dragged=card;card.style.opacity='.45'});card.addEventListener('dragend',()=>{card.style.opacity='1';dragged=null});card.addEventListener('dragover',e=>e.preventDefault());card.addEventListener('drop',e=>{e.preventDefault();if(dragged&&dragged!==card){const grid=document.getElementById('goalGrid'),cards=[...grid.children],a=cards.indexOf(dragged),b=cards.indexOf(card);if(a<b)grid.insertBefore(dragged,card.nextSibling);else grid.insertBefore(dragged,card);}});});
+</script>
+</body></html>
